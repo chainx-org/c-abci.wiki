@@ -96,7 +96,7 @@ sudo ldconfig
 
 
 
-在make编译的时候报错：
+###在make编译的时候报错：
 
 ```bash
 /usr/bin/ld: cannot find -lc-abci
